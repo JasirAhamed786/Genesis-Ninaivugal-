@@ -1,4 +1,4 @@
-# 🧠 Ninaivugal — Advanced AI Memory Vault
+# 💕 Ninaivugal — Advanced AI Memory Vault
 
 **Ninaivugal** is an AI-driven memory vault designed to store, retrieve, and creatively interpret user memories.  
 It supports multimodal data (text, images, and audio) and enables semantic interactions through OpenAI models, embeddings, and vector storage.
@@ -103,7 +103,3 @@ This project is open source. Refer to the `LICENSE` file for details.
 
 ---
 
-## 👤 Author
-
-Built with ❤️ by T Dinesh Kumar
-🔗 LinkedIn: https://www.linkedin.com/in/dinesh-kumar-kct
